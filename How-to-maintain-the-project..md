@@ -7,7 +7,7 @@ Please init your git info on your computer, considering references this [post](h
 # Update project
 
 You can clone this project to your local machine and sync by git;
-Or you can edit the [index.md](https://github.com/Waynehfut/meet/blob/gh-pages/index.md) file.
+Or you can edit the [index.md](https://github.com/Waynehfut/meet/blob/gh-pages/index.md) file manually.
 
 # Check status
 
