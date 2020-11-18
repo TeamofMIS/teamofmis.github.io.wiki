@@ -1,23 +1,37 @@
 # How to maintains the meet info
 
-## Git
-
-Please init your git info on your computer, considering references this [post](https://blog.waynehfut.com/2020/02/20/quickgittur/).
-
-## Update info
+## Update
 
 You can clone [this project](https://github.com/Waynehfut/meet) to your local machine and sync by git (recommend).
 
+Please init your git info on your computer first, considering references this [post](https://blog.waynehfut.com/2020/02/20/quickgittur/).
+
 ```shell
 git clone git@github.com:Waynehfut/meet.git
-# make some modification
+# after make some modification
 git commit -m "modify message"
-git pull gh-pages
-git push
+git pull origin
+git push origin gh-pages
 ```
 
-Or you can edit the [index.md](https://github.com/Waynehfut/meet/blob/gh-pages/index.md) file manually.
+DO NOT push any unrelate file to the git and please double check the push info to avoid any issues.
+
+### Attachments
+
+Please place your attachments in the `attachments`'s coresponding folder, and access the item with the relative path, such as:
+
+```markdown
+[attachments](/attachments/other/step-wise-approach-cnn-model-77-0344-accuracy.ipynb)
+```
+
+![Attachments](https://raw.githubusercontent.com/Waynehfut/blog/img/img/20201118133216.png)
+
+### Add record
+
+You can edit the [index.md](https://github.com/Waynehfut/meet/blob/gh-pages/index.md) on your local git repo with any text editor you like.
+Or you can edit the [index.md](https://github.com/Waynehfut/meet/blob/gh-pages/index.md) file manually on this page.
+![Check here](https://raw.githubusercontent.com/Waynehfut/blog/img/img/20201118133714.png)
 
 ## Check status
 
-You can check the [Meet](http://meet.waynehfut.com/) for your most recent info.
+You can check the [Meet](http://meet.waynehfut.com/) for most recent update.
