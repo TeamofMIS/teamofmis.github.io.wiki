@@ -1,5 +1,9 @@
 # How to maintains the meet info
 
+## Markdown
+
+You can check [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax) for writing in Markdown.
+
 ## Update
 
 You can clone [this project](https://github.com/Waynehfut/meet) to your local machine and sync by git (recommend).
