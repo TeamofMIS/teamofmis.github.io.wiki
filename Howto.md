@@ -6,7 +6,7 @@ This site is powered by [jekyll](https://docs.github.com/en/pages/setting-up-a-g
 
 ## Edit
 
-You can just press '.' button on the [Repo](https://github.com/TeamofMIS/meet) page, then you will open the GitHub web editor as use the VS code in your local machine.
+You can just press '.' button on the [Repo](https://github.com/TeamofMIS/meet) page, then you will lead you to the GitHub web editor as use the VS code in your local machine.
 
 ![VS Code Web](https://raw.githubusercontent.com/Waynehfut/blog/img/img20210914170607.png)
 
@@ -18,7 +18,8 @@ Please place your attachments in the `assets`'s corresponding folder, and access
 [attachments](assets/slides/2021-05-18-Piracy_Plagiarism_and_Copyright_Infringement.pdf)
 ```
 
-`Attention: File names should not contain spaces!`
+!!! Attention: 
+File names should not contain spaces!
 
 ![](https://raw.githubusercontent.com/Waynehfut/blog/img/img20210914172027.png)
 
